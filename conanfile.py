@@ -47,11 +47,11 @@ class GoogleCloudCPPCommonConan(ConanFile):
 
     def build(self):
         cmake = self._configure_cmake()
-        cmake.build(target="google_cloud_cpp_common")
+        #cmake.build(target="google_cloud_cpp_common")
 
     def package(self):
         cmake = self._configure_cmake()
         cmake.install()
 
     def package_info(self):
-        self.cpp_info.libs = ["google_cloud_cpp_common"]
+        self.cpp_info.libs = ["google_cloud_cpp_common", "google_cloud_cpp_grpc_utils"]
