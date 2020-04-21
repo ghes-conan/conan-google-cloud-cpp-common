@@ -3,7 +3,7 @@ import os
 
 class GoogleCloudCPPCommonConan(ConanFile):
     name = "google_cloud_cpp_common"
-    version = "0.16.0"
+    version = "0.25.0"
     url = "https://github.com/googleapis/google-cloud-cpp-common"
     homepage = "https://github.com/googleapis/google-cloud-cpp-common"
     settings = "os", "compiler", "build_type", "arch"
