@@ -3,7 +3,8 @@ import os
 
 class GoogleCloudCPPCommonConan(ConanFile):
     name = "google_cloud_cpp_common"
-    version = "0.25.0"
+    version = "0.25.1"
+    upstream_version = "0.25.0"
     url = "https://github.com/googleapis/google-cloud-cpp-common"
     homepage = "https://github.com/googleapis/google-cloud-cpp-common"
     settings = "os", "compiler", "build_type", "arch"
@@ -27,7 +28,7 @@ class GoogleCloudCPPCommonConan(ConanFile):
 
     def source(self):
         self.run("git clone git@github.vaticlabs.net:anthony/google-cloud-cpp-common.git")
-        self.run("cd google-cloud-cpp-common && git checkout v{} && cd ..".format(self.version))
+        self.run("cd google-cloud-cpp-common && git checkout v{} && cd ..".format(self.upstream_version))
         cmake_path = os.path.join("google-cloud-cpp-common", "google", "cloud", "CMakeLists.txt")
         tools.replace_in_file(cmake_path, "add_subdirectory(samples)", "")
 
