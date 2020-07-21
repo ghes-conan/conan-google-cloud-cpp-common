@@ -8,7 +8,7 @@ image=${ZBUILD_IMAGE:-gcr.io/dmz-vaticlabs-com/jenkins/conan-builder:7-latest}
 zbuild="zbuild --image ${image}"
 
 name="google_cloud_cpp_common"
-version="0.25.0"
+version="0.25.1"
 
 user="vatic"
 channel="stable"
