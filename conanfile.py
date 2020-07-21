@@ -21,7 +21,7 @@ class GoogleCloudCPPCommonConan(ConanFile):
     _build_subfolder = "build_subfolder"
 
     def requirements(self):
-        self.requires.add("crc32c/1.0.6@{}/{}".format(self.user, self.channel))
+        self.requires.add("crc32c/1.1.0@{}/{}".format(self.user, self.channel))
         self.requires.add("curl/7.64.1@{}/{}".format(self.user, self.channel))
         self.requires.add("googleapis/0.6.0@{}/{}".format(self.user, self.channel))
 
